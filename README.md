@@ -118,6 +118,10 @@ See `index.html` for complete examples.
 | `Escape` | Close dropdown |
 | `←` | Close submenu, return to parent |
 
+Toggles that are not natively focusable, such as a `<span>` for a menu
+parent without a link, get `tabindex="0"` and `role="button"`
+automatically.
+
 ### WCAG Compliance
 
 | Criterion | Level | Description |
