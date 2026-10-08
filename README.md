@@ -102,7 +102,7 @@ menu behavior and fail `aria-required-children` next to button toggles.
 | `.bs-dropdown-caret` | Clickable caret button |
 | `.bs-dropdown-submenu` | Container for nested dropdown |
 
-See `index.html` and `demo.html` for complete examples.
+See `index.html` for complete examples.
 
 ---
 
